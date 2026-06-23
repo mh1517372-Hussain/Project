@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+body{
+    /* background-color: #EDEDED; */
+}
+/* ================= NAVBAR ================= */
+
+header{
+    margin-bottom: 20px;
+}
+
+nav{
+    border-radius: 8PX;
+    margin-top: 50px;
+    
+    box-shadow: 0 0 10px rgb(96, 95, 95);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 7%;
+
+    margin-left: 4.3%;
+    margin-right: 4.3%;
+}
+
+.logo{
+    transition: 0.7s;
+    color: black;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-size: 35px;
+}
+.logo:hover{
+    transform: scale(1.05);
+}
+nav ul{
+    display: flex;
+    gap: 10px;
+}
+
+nav ul li{
+    display: inline-block;
+    padding: 10px 25px;
+}
+
+.login {
+    cursor: pointer;
+}
+.icon i
+{
+    cursor: pointer;
+}
+
+/* LINKS (pill style buttons) */
+nav ul li a{
+     cursor: pointer;
+    color: black;
+    text-decoration: none;
+    position: relative;
+    text-decoration: none;
+    color: rgb(8, 8, 8);
+    font-weight: bold;
+    transition: 0.5s;
+}
+.login{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login a{
+    position: relative;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+/* underline animation */
+
+nav ul li a::after{
+content: "";
+position: absolute;
+left: 50%;
+bottom: -5px;
+width: 0%;
+height: 2px;
+background-color: #000000;
+
+ transition: 0.5s;
+ transform: translateX(-50%);
+
+}
+
+.login a::after{
+    content: "";
+    position: absolute;
+    left: 0%;
+    bottom: -4px;
+
+    width: 0%;
+    height: 2px;
+    background: black;
+
+    transition: width 0.4s ease;
+}
+/* hover animation */
+.login a:hover::after,
+nav ul li a:hover::after{
+    width: 100%;
+}
+.login a:hover{
+    transform: scale(1.09);
+}
+nav li:hover{
+    transform: scale(1.09);
+}
+
+
+
+.about-section,
+.hero{
+    width: 92%;
+    margin: 50px auto;
+    background: #F3F3F3;
+    border-radius: 12px;
+    padding: 60px 70px;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+.content-box{
+    padding-top: 20px;
+    padding-left: 18%;
+    /* padding-right: 13%; */
+   /* text-align: center; */
+   margin-top: 40px;
+ 
+}
+.content-box h2{
+    font-weight: bold;
+font-size: 40px;
+}
+.content-box p{
+    font-size: 17px;
+}
+.read-but,
+.ab-but{
+    width: 170px;
+  height: 40px;
+  background-color: #6FB7BE;
+  color: #FFFFFF;
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+ margin-left: 8px;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-flex;
+  user-select: auto;
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  /* box-shadow: #FFFFFF; */
+  border: none;
+}
+
+.con-but {
+  width: 170px;
+  height: 40px;
+   background-color: #F39A4A;
+  color: #FFFFFF;
+    font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  /* border-radius: 4px solid white; */
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: inline-flex;
+  user-select: auto;
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  /* box-shadow: #FFFFFF; */
+  border: none;
+}
+.read-but:hover,
+.ab-but:hover,
+.con-but:hover {
+  transform: translateY(-3px);
+  background: #e94560;
+  color: #ffffff;
+}
+.read-but:active,
+.ab-but:active,
+.con-but:active {
+  transform: scale(0.96);
+}
+
+.about-section img{
+    height: 90%;
+    width: 95%;
+}
